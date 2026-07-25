@@ -1,0 +1,16 @@
+.manager-chat-btn {
+  position: relative;
+  min-height: 40px !important;
+  padding: 8px 12px !important;
+  box-shadow: none !important;
+}
+
+.manager-chat-btn__dot {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ef5350;
+}

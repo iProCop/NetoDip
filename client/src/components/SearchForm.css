@@ -1,0 +1,132 @@
+/* FigmaV2: ТЗ/FigmaV2/1. main/search from.md */
+
+.hero-search-form {
+  background: var(--color-bg-search);
+  border: 1px solid var(--color-figma-black);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hero-search-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 0;
+}
+
+.hero-search-form label {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0;
+  color: var(--color-figma-black);
+  margin-bottom: 0;
+}
+
+.hero-search-form input {
+  height: 51px;
+  padding: 16px 24px;
+  border-radius: 16px;
+  border: 1px solid var(--color-figma-black);
+  background: var(--color-input-bg);
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--color-figma-black);
+}
+
+.hero-search-form input:focus {
+  outline: 2px solid rgba(106, 163, 120, 0.45);
+  border-color: var(--color-figma-black);
+}
+
+.hero-search-form .form-row-dates {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.hero-search-form__submit-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: auto;
+  padding-top: 16px;
+}
+
+.btn-search-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 296px;
+  height: 51px;
+  padding: 16px 24px;
+  gap: 10px;
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0;
+  border-radius: 16px;
+  border: 1px solid var(--color-figma-black);
+  background: var(--color-accent);
+  color: var(--color-figma-black);
+  box-shadow: 4px 4px 0 var(--color-figma-black);
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.btn-search-submit:hover {
+  background: var(--color-accent-hover);
+}
+
+.btn-search-submit:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--color-figma-black);
+}
+
+/* FigmaV2: модуль поиска 1280×548 — блок 732 + картинка 514 */
+.search-hero {
+  max-width: 1280px;
+  display: grid;
+  grid-template-columns: minmax(0, 732px) minmax(0, 514px);
+  gap: 48px;
+  align-items: start;
+}
+
+.search-hero__image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 548px;
+}
+
+.search-hero__image img {
+  max-width: 514px;
+  max-height: 548px;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 1100px) {
+  .search-hero {
+    grid-template-columns: 1fr;
+    max-width: 732px;
+    margin: 0 auto;
+  }
+
+  .search-hero__image {
+    min-height: auto;
+    order: -1;
+  }
+
+  .search-hero__image img {
+    max-height: 320px;
+  }
+}

@@ -1,0 +1,137 @@
+.admin-chat-panel {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 900;
+  display: flex;
+  flex-direction: column;
+  width: min(420px, calc(100vw - 48px));
+  max-height: 70vh;
+  border: 1px solid var(--color-figma-black);
+  border-radius: 24px;
+  background: #f6fff7;
+  box-shadow: 8px 8px 0 var(--color-figma-black);
+}
+
+.admin-chat-panel__header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  background: #d6ead8;
+  border-radius: 24px 24px 0 0;
+}
+
+.admin-chat-panel__header strong {
+  font-family: var(--font-heading);
+  font-size: 16px;
+}
+
+.admin-chat-panel__header span {
+  flex: 1;
+  font-family: var(--font-heading);
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+.admin-chat-panel__header button {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.admin-chat-panel__empty {
+  padding: 24px;
+  font-family: var(--font-heading);
+  font-size: 14px;
+}
+
+.admin-chat-panel__tabs {
+  display: flex;
+  gap: 8px;
+  padding: 12px 16px 0;
+}
+
+.admin-chat-panel__tabs button {
+  padding: 6px 12px;
+  border: 1px solid var(--color-figma-black);
+  border-radius: 12px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.admin-chat-panel__tabs button.is-active {
+  background: var(--color-accent);
+}
+
+.admin-chat-panel__messages {
+  flex: 1;
+  overflow: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-chat-panel__bubble {
+  max-width: 85%;
+  padding: 10px 14px;
+  border-radius: 16px;
+  font-family: var(--font-heading);
+  font-size: 14px;
+}
+
+.admin-chat-panel__bubble.is-mine {
+  align-self: flex-end;
+  background: var(--color-accent);
+}
+
+.admin-chat-panel__bubble.is-other {
+  align-self: flex-start;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.admin-chat-panel__author {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 11px;
+  opacity: 0.75;
+}
+
+.admin-chat-panel__bubble time {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+  opacity: 0.7;
+}
+
+.admin-chat-panel__form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px 16px;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.admin-chat-panel__form input {
+  flex: 1;
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid var(--color-figma-black);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.admin-chat-panel__form button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--color-figma-black);
+  border-radius: 50%;
+  background: #6aa378;
+  cursor: pointer;
+}

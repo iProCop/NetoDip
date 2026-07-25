@@ -1,0 +1,12 @@
+# Подключение к локальному PostgreSQL (без Docker-контейнера БД)
+# Использование: docker compose -f docker-compose.yaml -f docker-compose.local-db.yaml up --build app
+
+services:
+  postgres:
+    profiles: ["never"]
+
+  app:
+    environment:
+      POSTGRES_HOST: host.docker.internal
+      POSTGRES_PORT: ${POSTGRES_PORT:-5432}
+    depends_on: {}

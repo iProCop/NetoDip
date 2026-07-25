@@ -1,0 +1,82 @@
+.manager-books__hint {
+  margin: -16px 0 24px;
+  font-family: var(--font-heading);
+  font-size: 16px;
+  line-height: 1.4;
+  color: var(--color-text-muted);
+}
+
+.manager-books__picker {
+  position: relative;
+  margin-bottom: 24px;
+}
+
+.manager-books__picker-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 51px;
+  padding: 14px 20px;
+  border: 1px solid var(--color-figma-black);
+  border-radius: 16px;
+  background: var(--color-input-bg);
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.manager-books__picker-list {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  z-index: 10;
+  max-height: 280px;
+  overflow: auto;
+  margin: 0;
+  padding: 8px;
+  list-style: none;
+  border: 1px solid var(--color-figma-black);
+  border-radius: 16px;
+  background: #fffef0;
+}
+
+.manager-books__picker-list button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.manager-books__picker-list button.is-active {
+  background: #d6ead8;
+}
+
+.manager-books__picker-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  font-size: 13px;
+}
+
+.manager-books__info h2 {
+  margin: 0 0 20px;
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 700;
+}

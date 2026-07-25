@@ -1,0 +1,372 @@
+/* Shared admin UI — FigmaV2/admin */
+
+.admin-page__title {
+  margin: 0 0 32px;
+  font-family: var(--font-heading);
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-figma-black);
+}
+
+.admin-page__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.admin-page__header .admin-page__title {
+  margin: 0;
+}
+
+.admin-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 51px;
+  padding: 14px 24px;
+  border: 1px solid var(--color-figma-black);
+  border-radius: 16px;
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  text-decoration: none;
+  box-shadow: 4px 4px 0 var(--color-figma-black);
+}
+
+.admin-btn--accent {
+  background: var(--color-accent);
+  color: var(--color-figma-black);
+}
+
+.admin-btn--green {
+  background: #6aa378;
+  color: var(--color-figma-black);
+}
+
+.admin-btn--danger {
+  background: #ef5350;
+  color: var(--color-figma-black);
+}
+
+.admin-btn--ghost {
+  background: #fffef0;
+  color: var(--color-figma-black);
+}
+
+.admin-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.admin-field label {
+  display: block;
+  margin-bottom: 8px;
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-figma-black);
+}
+
+.admin-field input,
+.admin-field select,
+.admin-field textarea {
+  width: 100%;
+  min-height: 51px;
+  padding: 14px 20px;
+  border: 1px solid var(--color-figma-black);
+  border-radius: 16px;
+  background: var(--color-input-bg);
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-figma-black);
+  box-sizing: border-box;
+}
+
+.admin-field textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.admin-field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.admin-search {
+  position: relative;
+  margin-bottom: 24px;
+}
+
+.admin-search input {
+  width: 100%;
+  height: 51px;
+  padding: 14px 52px 14px 20px;
+  border: 1px solid var(--color-figma-black);
+  border-radius: 16px;
+  background: var(--color-input-bg);
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  box-sizing: border-box;
+}
+
+.admin-search svg {
+  position: absolute;
+  top: 50%;
+  right: 18px;
+  transform: translateY(-50%);
+  color: var(--color-text-muted);
+}
+
+.admin-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.admin-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 0 8px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  cursor: pointer;
+}
+
+.admin-filter.is-active {
+  color: var(--color-figma-black);
+  border-bottom-color: var(--color-figma-black);
+}
+
+.admin-table-module {
+  overflow: hidden;
+  border: 1px solid var(--color-figma-black);
+  border-radius: 16px;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.admin-table thead th {
+  height: 70px;
+  padding: 0 12px;
+  background: #d6ead8;
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.admin-table tbody td {
+  padding: 16px 12px;
+  border-top: 0;
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 500;
+  vertical-align: middle;
+}
+
+.admin-table tbody tr:nth-child(odd) td {
+  background: #fffef0;
+}
+
+.admin-table tbody tr:nth-child(even) td {
+  background: #f0fff1;
+}
+
+.admin-table tbody tr.is-selected td {
+  background: #699f7f;
+  color: #fff;
+}
+
+.admin-table tbody tr.is-selected .admin-table__muted {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.admin-table tbody tr {
+  cursor: pointer;
+}
+
+.admin-table__muted {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
+.admin-table__name {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.admin-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 24px;
+}
+
+.admin-pagination__btn,
+.admin-pagination__page {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--color-figma-black);
+  border-radius: 50%;
+  background: #fff;
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-pagination__btn {
+  background: #6aa378;
+  color: #fff;
+}
+
+.admin-pagination__page.is-active {
+  background: var(--color-accent);
+}
+
+.admin-pagination__dots {
+  padding: 0 4px;
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+.admin-message {
+  margin: 0 0 16px;
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 600;
+  color: #6aa378;
+}
+
+.admin-info-card {
+  margin-bottom: 32px;
+  padding: 28px 24px;
+  border: 1px solid var(--color-figma-black);
+  border-radius: 16px;
+  background: #fffef0;
+}
+
+.admin-info-card h2 {
+  margin: 0 0 20px;
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.admin-info-card dl {
+  display: grid;
+  gap: 12px;
+  margin: 0 0 24px;
+}
+
+.admin-info-card dl div {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 12px;
+}
+
+.admin-info-card dt {
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.admin-info-card dd {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.admin-info-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.admin-radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.admin-radio {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.admin-counter {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 16px;
+  border: 1px solid var(--color-figma-black);
+  border-radius: 16px;
+  background: var(--color-input-bg);
+}
+
+.admin-counter button {
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--color-figma-black);
+  border-radius: 50%;
+  background: #fff;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.admin-counter button:last-child {
+  background: #6aa378;
+}
+
+.admin-counter span {
+  min-width: 24px;
+  text-align: center;
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+@media (max-width: 680px) {
+  .admin-field-row {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-page__header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

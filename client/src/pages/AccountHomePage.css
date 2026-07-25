@@ -1,0 +1,72 @@
+/* FigmaV2: ТЗ/FigmaV2/lk.png — account user 1 */
+
+.account-home {
+  max-width: 760px;
+}
+
+.account-home__title {
+  margin: 0 0 24px;
+  font-family: var(--font-heading);
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-figma-black);
+}
+
+.account-home__text {
+  margin: 0 0 32px;
+  max-width: 640px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}
+
+.account-home__summary {
+  margin-bottom: 32px;
+  padding: 24px 32px;
+  background: var(--color-input-bg);
+  border: 1px solid var(--color-figma-black);
+  border-radius: var(--radius-lg);
+}
+
+.account-home__summary-text {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--color-figma-black);
+}
+
+.account-home__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.account-home__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 220px;
+  height: 51px;
+  padding: 16px 24px;
+  border-radius: 16px;
+  border: 1px solid var(--color-figma-black);
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  box-shadow: 4px 4px 0 var(--color-figma-black);
+}
+
+.account-home__btn--accent {
+  background: var(--color-accent);
+  color: var(--color-figma-black);
+}
+
+.account-home__btn--green {
+  background: var(--color-primary);
+  color: var(--color-figma-black);
+}

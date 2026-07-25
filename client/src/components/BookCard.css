@@ -1,0 +1,154 @@
+.book-card-h {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  background: var(--color-bg-card);
+  border-radius: var(--radius);
+  border: 1px solid var(--color-border);
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.book-card-h-main {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 20px;
+  flex: 1 1 auto;
+  min-height: 0;
+  align-items: start;
+}
+
+.book-card-h-cover {
+  width: 140px;
+  height: 197px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  background: white;
+  display: flex;
+}
+
+.book-card-h-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.book-card-h-body {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  height: 100%;
+}
+
+.book-card-h-title {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 10px;
+  color: var(--color-text);
+  flex-shrink: 0;
+}
+
+.book-card-h-field {
+  font-size: 14px;
+  line-height: 1.45;
+  margin-bottom: 6px;
+  flex-shrink: 0;
+}
+
+.book-card-h-label {
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.book-card-h-value {
+  color: var(--color-text);
+}
+
+.book-card-h-desc-field {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  margin-bottom: 8px;
+  overflow: hidden;
+}
+
+.book-card-h-desc-field .book-card-h-label {
+  flex-shrink: 0;
+  margin-bottom: 4px;
+}
+
+.book-card-h-value-multiline {
+  flex: 1 1 auto;
+  min-height: 0;
+  margin: 0;
+  overflow: hidden;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  text-overflow: ellipsis;
+  word-break: break-word;
+}
+
+.book-card-h-library-field {
+  flex-shrink: 0;
+  margin-bottom: 0;
+}
+
+/* FigmaV2: кнопка «Забронировать» 451×51 */
+.book-card-h-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 451px;
+  height: 51px;
+  margin-top: auto;
+  padding: 16px 24px;
+  gap: 10px;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--color-text);
+  text-decoration: none;
+  background: #ffc33e;
+  border: 1px solid #000000;
+  border-radius: 16px;
+  box-shadow: 4px 4px 0 #000000;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.book-card-h-btn:hover {
+  background: #e6ad2a;
+}
+
+.book-card-h-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 #000000;
+}
+
+.book-card-h-btn.is-disabled {
+  opacity: 0.6;
+  pointer-events: none;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .book-card-h-main {
+    grid-template-columns: 1fr;
+  }
+
+  .book-card-h-cover {
+    width: 100%;
+    height: 200px;
+    min-height: 200px;
+  }
+}

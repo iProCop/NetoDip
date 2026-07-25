@@ -1,0 +1,62 @@
+.footer {
+  margin-top: 64px;
+  background: var(--color-bg-section);
+  padding: 48px 0 24px;
+  position: relative;
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  top: -28px;
+  left: 0;
+  right: 0;
+  height: 56px;
+  background: url('/assets/amorphous-shape-1.svg') center top / cover no-repeat;
+  opacity: 0.5;
+}
+
+.footer-inner {
+  text-align: center;
+}
+
+.footer-logo {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin-bottom: 20px;
+  color: var(--color-primary-deep);
+}
+
+.social-row {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.social-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  border: 2px solid var(--color-primary-deep);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.15s;
+}
+
+.social-btn:hover {
+  transform: scale(1.05);
+}
+
+.social-btn img {
+  width: 22px;
+  height: 22px;
+}
+
+.footer-copy {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}

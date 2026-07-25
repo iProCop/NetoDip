@@ -1,0 +1,105 @@
+.book-carousel {
+  width: 100%;
+  overflow: hidden;
+}
+
+.book-carousel-track {
+  display: flex;
+  gap: 20px;
+  transition: transform 0.3s ease;
+}
+
+.book-carousel-empty {
+  color: var(--color-text-muted);
+}
+
+/* FigmaV2: карточка книги 515×486, padding 32 → кнопка 451px */
+.book-carousel .book-card-h {
+  flex: 0 0 515px;
+  width: 515px;
+  height: 486px;
+  padding: 32px;
+  border-radius: 32px;
+  background: #fffef0;
+  border: 1px solid #000000;
+}
+
+.book-carousel .book-card-h-main {
+  grid-template-columns: 140px 1fr;
+  gap: 20px;
+  align-items: start;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.book-carousel .book-card-h-cover {
+  width: 140px;
+  height: 197px;
+  min-height: 197px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  border: 1px solid #000000;
+}
+
+.book-carousel .book-card-h-body {
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.book-carousel .book-card-h-title {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.book-carousel .book-card-h-field {
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.book-carousel .book-card-h-desc-field {
+  flex: 1 1 auto;
+  min-height: 0;
+  max-height: 100%;
+  margin-bottom: 8px;
+  overflow: hidden;
+}
+
+.book-carousel .book-card-h-value-multiline {
+  font-size: 15px;
+  line-height: 1.55;
+  -webkit-line-clamp: 6;
+}
+
+.book-carousel .book-card-h-btn {
+  width: 100%;
+  max-width: none;
+  margin-top: 16px;
+}
+
+@media (max-width: 1199px) {
+  .book-carousel .book-card-h {
+    flex: 0 0 420px;
+    width: 420px;
+    height: auto;
+    min-height: 460px;
+    padding: 24px;
+  }
+
+  .book-carousel .book-card-h-cover {
+    width: 120px;
+    height: 168px;
+    min-height: 168px;
+  }
+}
+
+@media (max-width: 899px) {
+  .book-carousel .book-card-h {
+    flex: 0 0 100%;
+    width: 100%;
+    max-width: 515px;
+    height: auto;
+    min-height: 420px;
+  }
+}
