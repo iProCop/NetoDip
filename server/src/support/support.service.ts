@@ -97,22 +97,21 @@ export class SupportService {
     return this.messageToDto(saved);
   }
 
-  async getMessages(supportRequest: number): Promise<MessageDto[]> {
-    const messages = await this.messagesRepo.find({
+  private async fetchMessagesWithAuthor(supportRequest: number) {
+    return this.messagesRepo.find({
       where: { supportRequestId: supportRequest },
       relations: ['author'],
       order: { sentAt: 'ASC' },
     });
+  }
+
+  async getMessages(supportRequest: number): Promise<MessageDto[]> {
+    const messages = await this.fetchMessagesWithAuthor(supportRequest);
     return messages.map((m) => this.messageToDto(m));
   }
 
   async getMessagesForApi(supportRequest: number) {
-    const messages = await this.messagesRepo.find({
-      where: { supportRequestId: supportRequest },
-      relations: ['author'],
-      order: { sentAt: 'ASC' },
-    });
-
+    const messages = await this.fetchMessagesWithAuthor(supportRequest);
     return messages.map((m) => ({
       id: String(m.id),
       createdAt: m.sentAt.toISOString(),

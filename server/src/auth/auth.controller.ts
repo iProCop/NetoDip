@@ -8,6 +8,8 @@ import {
   UseGuards,
 } from '@nestjs/common';
 import { Request } from 'express';
+import { LoginDto } from '../dto/login.dto';
+import { RegisterDto } from '../dto/register.dto';
 import { UsersService } from '../users/users.service';
 import { AuthenticatedGuard } from './guards/authenticated.guard';
 
@@ -16,10 +18,7 @@ export class AuthController {
   constructor(private readonly usersService: UsersService) {}
 
   @Post('login')
-  async login(
-    @Body() body: { name: string; password: string },
-    @Req() req: Request,
-  ) {
+  async login(@Body() body: LoginDto, @Req() req: Request) {
     if (req.isAuthenticated?.()) {
       throw new UnauthorizedException('Already authenticated');
     }
@@ -61,16 +60,7 @@ export class RegisterController {
   constructor(private readonly usersService: UsersService) {}
 
   @Post('register')
-  async register(
-    @Body()
-    body: {
-      email: string;
-      password: string;
-      name: string;
-      contactPhone?: string;
-    },
-    @Req() req: Request,
-  ) {
+  async register(@Body() body: RegisterDto, @Req() req: Request) {
     if (req.isAuthenticated?.()) {
       throw new UnauthorizedException('Already authenticated');
     }

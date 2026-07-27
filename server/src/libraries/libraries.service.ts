@@ -182,6 +182,18 @@ export class LibrariesService {
     return this.booksRepo.save(book);
   }
 
+  async increaseAvailableCopies(bookId: number) {
+    const book = await this.booksRepo.findOne({ where: { id: bookId } });
+    if (!book) throw new NotFoundException('Book not found');
+
+    book.availableCopies += 1;
+    if (book.totalCopies && book.availableCopies > book.totalCopies) {
+      book.availableCopies = book.totalCopies;
+    }
+    book.isAvailable = book.availableCopies > 0;
+    return this.booksRepo.save(book);
+  }
+
   private bookToResponse(book: Book) {
     return {
       id: String(book.id),
